@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "edu_portal": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'WaqpAXohw3WIxUhP74qald6p7dP2'"
+    }
+  }
+}
