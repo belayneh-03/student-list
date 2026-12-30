@@ -19,6 +19,13 @@
       to { opacity: 1; transform: translateY(0); }
     }
     @media print {
+      /* No page margin leaves the browser no room for its date, title and address */
+      @page { margin: 0; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      body { display: block !important; min-height: 0 !important; }
+      main { padding: 0 12mm !important; }
+      .print-card { margin: 12mm 0 !important; break-inside: avoid; }
+      .print-card + .print-card { break-before: page; }
       .no-print { display: none !important; }
       body { background: white !important; }
       .print-card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; }
